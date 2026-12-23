@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #14110e;
+    color: #f4ece0;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-surface {
+  background: rgba(24, 19, 14, 0.84);
+  border: 1px solid rgba(224, 180, 120, 0.22);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hud-button {
+  background: rgba(34, 27, 20, 0.88);
+  border: 1px solid rgba(224, 180, 120, 0.25);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, border-color 140ms ease;
+}
+
+.hud-button:hover:not(:disabled) {
+  background: rgba(54, 42, 30, 0.94);
+  border-color: rgba(235, 178, 86, 0.55);
+}
+
+.hud-button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.hud-button:focus-visible {
+  outline: 2px solid #e09f3e;
+  outline-offset: 2px;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.72), 0 1px 2px rgba(0, 0, 0, 0.9);
+}

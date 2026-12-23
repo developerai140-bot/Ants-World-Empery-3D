@@ -1,0 +1,6 @@
+{
+  "name": "Ant World Empery 3D",
+  "description": "3D симулятор колонии муравьёв с открытым миром, строительством муравейника, добычей ресурсов и динамической погодой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
